@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex align-items-center min-vh-100 py-5">
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card shadow-sm border-0 rounded-3">
+          <div class="card-body p-4">
+
+            <h3 class="card-title text-center mb-4 fw-bold">Create Account</h3>
+
+            <form id="signupForm" action="#" method="POST">
+              <div class="mb-3">
+                <label for="firstNameInput" class="form-label">First name</label>
+                <input type="text" class="form-control" id="firstNameInput" name="firstName" placeholder="Enter your first name" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="lastNameInput" class="form-label">Last name</label>
+                <input type="text" class="form-control" id="lastNameInput" name="lastName" placeholder="Enter your last name" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="passwordInput" class="form-label">Password</label>
+                <input type="password" class="form-control" id="passwordInput" name="password" placeholder="Enter your password" required>
+              </div>
+
+              <div class="mb-4">
+                <label for="confirmPasswordInput" class="form-label">Confirm password</label>
+                <input type="password" class="form-control" id="confirmPasswordInput" name="confirmPassword" placeholder="Re-enter your password" required>
+                <div class="invalid-feedback">Passwords do not match.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100 py-2">Sign Up</button>
+              <p id="message" class="mt-3 mb-0"></p>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
